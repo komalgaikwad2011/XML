@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<moviesinfo>
+    <movie>
+        <actorname>abc</actorname>
+        <movietitle>aaa</movietitle>
+    </movie>
+    <movie>
+        <actorname>xyz</actorname>
+        <movietitle>bbb</movietitle>
+    </movie>
+    <movie>
+        <actorname>pqr</actorname>
+        <movietitle>ccc</movietitle>
+    </movie>
+</moviesinfo>

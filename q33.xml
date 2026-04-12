@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<studentinfo>
+    <student>
+        <rollno>1</rollno>
+        <name>abc</name>
+        <addr>xyz</addr>
+        <college>rbnb</college>
+        <course>bcs</course>
+    </student>
+    <student>
+        <rollno>2</rollno>
+        <name>pqr</name>
+        <addr>stv</addr>
+        <college>rbnb2</college>
+        <course>bcs1</course>
+    </student>
+</studentinfo>
